@@ -1,186 +1,108 @@
-<!-- ════════════════════════════════════════════════════════════════════
-     GitHub Profile README — github.com/Fix85
-     Place this file at  Fix85/Fix85/README.md  (repo name = username,
-     public, default branch).  GitHub auto-renders it on the profile.
-
-     All image services below were verified live during authoring:
-       readme-typing-svg.demolab.com                (typing hero)
-       img.shields.io                               (stack badges)
-       komarev.com                                  (profile views)
-       github-readme-stats-eight-theta.vercel.app   (stats + top-langs)
-       github-readme-activity-graph.vercel.app      (contribution graph)
-
-     ⚠️  No streak-stats:
-     github-readme-streak-stats.herokuapp.com hard-codes a white 495x195
-     outer <rect> behind every theme — including theme=transparent — so
-     the card always renders a 1px white halo on a dark profile page.
-     There's no URL param to suppress it.  We dropped the streak card
-     rather than ship a visible rendering glitch.
-
-     ⚠️  About the `-eight-theta` mirror:
-     The official deployment at github-readme-stats.vercel.app was
-     DEPLOYMENT_PAUSED by Vercel at authoring time (monthly bandwidth
-     limit on the public anuraghazra deployment).  `-eight-theta` is
-     a community mirror of the same codebase.  If the mirror ever 404s
-     and the official one comes back online, swap host names:
-       github-readme-stats-eight-theta.vercel.app
-         →  github-readme-stats.vercel.app
-     Or vice versa.  Same query-string schema either way.
-     ════════════════════════════════════════════════════════════════════ -->
-
-<!-- ─── HERO ────────────────────────────────────────────────────── -->
-
 <div align="center">
 
 <a href="https://github.com/Fix85">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&pause=900&color=6E6FF5&center=true&vCenter=true&width=620&height=80&lines=Hi%2C+I'm+Fix85+%F0%9F%91%8B;Systems+programmer;C%2B%2B+%E2%80%A2+Rust+%E2%80%A2+Go+%E2%80%A2+TypeScript;Always+shipping+something"
-    alt="Fix85 — Systems programmer (C++, Rust, Go, TypeScript)"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" alt="Fix85 - Systems and client programmer" width="100%" />
+  </picture>
 </a>
 
-<p>
-  <em>Building things that need to be correct, not just clever.</em>
-</p>
+<br /><br />
 
 <p>
-  <a href="https://github.com/Fix85?tab=followers">
-    <img alt="Followers"
-         src="https://img.shields.io/github/followers/Fix85?label=Followers&style=for-the-badge&labelColor=0E0E12&color=6E6FF5" />
+  <a href="https://paradoxclient.com">
+    <img alt="Paradox Client" src="https://img.shields.io/badge/Paradox%20Client-paradoxclient.com-3b82f6?style=for-the-badge&labelColor=171716" />
   </a>
-  <img alt="Profile views"
-       src="https://komarev.com/ghpvc/?username=Fix85&label=Profile%20views&style=for-the-badge&color=6E6FF5&labelColor=0E0E12" />
-  <a href="https://github.com/Fix85?tab=repositories">
-    <img alt="Public repos"
-         src="https://img.shields.io/badge/dynamic/json?label=Public%20repos&style=for-the-badge&labelColor=0E0E12&color=6E6FF5&query=$.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FFix85" />
+  <a href="https://discord.gg/paradoxclient">
+    <img alt="Discord" src="https://img.shields.io/badge/Discord-Community-252524?style=for-the-badge&logo=discord&logoColor=f5f5f4&labelColor=171716" />
   </a>
-  <a href="https://t.me/Fix85Dev" target="_blank">
-    <img alt="Telegram Channel"
-         src="https://img.shields.io/badge/Telegram-Fix85Dev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0E0E12" />
+  <a href="https://t.me/Fix85Dev">
+    <img alt="Telegram" src="https://img.shields.io/badge/Telegram-Fix85Dev-252524?style=for-the-badge&logo=telegram&logoColor=f5f5f4&labelColor=171716" />
   </a>
+  <a href="https://www.youtube.com/@ParadoxClient_MC">
+    <img alt="YouTube" src="https://img.shields.io/badge/YouTube-Paradox-252524?style=for-the-badge&logo=youtube&logoColor=f5f5f4&labelColor=171716" />
+  </a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Fix85&label=Views&style=for-the-badge&color=252524&labelColor=171716" />
 </p>
 
 </div>
 
 <br />
 
-<!-- ─── ABOUT ───────────────────────────────────────────────────── -->
-
-## 💻 About Me
-
-```yaml
-focus:
-  - low-level Windows internals
-  - network protocols & client/server architecture
-  - full-stack web (TypeScript, React, Vite)
-
-daily_drivers:  [C++, Rust, Go, TypeScript]
-on_the_bench:   [Python, Java, Kotlin]
-
-editor:         [VS Code, Visual Studio]
-shell:          [PowerShell, Git Bash]
-os:             Windows 11 (primary) · Linux (servers)
-
-philosophy: >
-  Pick the right tool for each layer of the stack.
-  Correctness over cleverness.
-  Ship something every day.
-```
-
-<br />
-
-<!-- ─── TECH STACK ──────────────────────────────────────────────── -->
-
-## 🛠️ Tech Stack
-
-#### Languages
-<p>
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=ffffff" />
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-B7410E?style=for-the-badge&logo=rust&logoColor=ffffff" />
-  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=ffffff" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=ffffff" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffffff" />
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=ffffff" />
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=ffffff" />
-</p>
-
-#### Frontend
-<p>
-  <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=ffffff" />
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=ffffff" />
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=ffffff" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=ffffff" />
-  <img alt="TailwindCSS" src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=ffffff" />
-</p>
-
-#### Backend & Infrastructure
-<p>
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000000" />
-  <img alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=ffffff" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=ffffff" />
-  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=ffffff" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=ffffff" />
-  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=ffffff" />
-</p>
-
-#### Tools
-<p>
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=ffffff" />
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=ffffff" />
-  <img alt="CMake" src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=ffffff" />
-  <img alt="Ninja" src="https://img.shields.io/badge/Ninja-000000?style=for-the-badge&logo=ninja&logoColor=ffffff" />
-  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=ffffff" />
-  <img alt="Visual Studio" src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=ffffff" />
-</p>
-
-<br />
-
-<!-- ─── STATS ───────────────────────────────────────────────────── -->
-
-## 📊 GitHub Stats
+## Paradox Client
 
 <div align="center">
 
-<a href="https://github.com/Fix85">
-  <img
-    height="180"
-    src="https://github-readme-stats-eight-theta.vercel.app/api?username=Fix85&hide_title=true&hide_border=true&show_icons=true&bg_color=00000000&title_color=ffffff&text_color=9CA0AA&icon_color=6E6FF5&ring_color=6E6FF5&include_all_commits=true&count_private=true&card_width=440"
-    alt="Fix85 — GitHub stats"
-  />
-  <img
-    height="180"
-    src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Fix85&hide_title=true&hide_border=true&layout=compact&langs_count=8&bg_color=00000000&title_color=ffffff&text_color=9CA0AA&hide=html,css&card_width=380"
-    alt="Fix85 — most used languages"
-  />
+<a href="https://paradoxclient.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/paradox-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/paradox-light.svg" />
+    <img src="./assets/paradox-dark.svg" alt="Paradox Client - Free Minecraft Java Edition client and launcher" width="100%" />
+  </picture>
 </a>
+
+<p>
+  <sub>
+    <a href="https://paradoxclient.com">Website</a> &nbsp;&middot;&nbsp;
+    <a href="https://paradoxclient.com/download/">Download</a> &nbsp;&middot;&nbsp;
+    <a href="https://discord.gg/paradoxclient">Discord</a> &nbsp;&middot;&nbsp;
+    <a href="https://t.me/ParadoxClient_MC">Telegram</a> &nbsp;&middot;&nbsp;
+    <a href="https://www.youtube.com/@ParadoxClient_MC">YouTube</a>
+  </sub>
+</p>
 
 </div>
 
 <br />
 
-<!-- ─── CONTRIBUTION ACTIVITY ───────────────────────────────────── -->
+## Open Source
 
-## 📈 Contribution Activity
+| Project | Stack | Description |
+|---|---|---|
+| [SelfNametag](https://github.com/Fix85/SelfNametag) | `Java` | Shows your own nametag above your head in third-person (F5). |
+| [SoundCulling](https://github.com/Fix85/SoundCulling) | `Java` | Block individual sound events via Mod Menu in Minecraft. |
+| [ParticleCulling](https://github.com/Fix85/ParticleCulling) | `Java` | Block individual particle types via Mod Menu to boost FPS. |
+| [beautiful-text](https://github.com/Fix85/beautiful-text) | `Java` | Automatically formats chat messages with color and style codes. |
+| [AutoVault](https://github.com/Fix85/AutoVault) | `Java` | Lightweight Fabric client utility for Minecraft. |
+| [PingDisplay](https://github.com/Fix85/PingDisplay) | `Java` | Clean latency HUD indicator for Fabric. |
+
+<br />
+
+## Tech Stack
+
+<p>
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-252524?style=for-the-badge&logo=cplusplus&logoColor=f5f5f4" />
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-252524?style=for-the-badge&logo=rust&logoColor=f5f5f4" />
+  <img alt="Go" src="https://img.shields.io/badge/Go-252524?style=for-the-badge&logo=go&logoColor=f5f5f4" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-252524?style=for-the-badge&logo=openjdk&logoColor=f5f5f4" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-252524?style=for-the-badge&logo=typescript&logoColor=f5f5f4" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-252524?style=for-the-badge&logo=python&logoColor=f5f5f4" />
+  <img alt="React" src="https://img.shields.io/badge/React-252524?style=for-the-badge&logo=react&logoColor=f5f5f4" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-252524?style=for-the-badge&logo=nextdotjs&logoColor=f5f5f4" />
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-252524?style=for-the-badge&logo=tailwindcss&logoColor=f5f5f4" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-252524?style=for-the-badge&logo=linux&logoColor=f5f5f4" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-252524?style=for-the-badge&logo=docker&logoColor=f5f5f4" />
+  <img alt="Nginx" src="https://img.shields.io/badge/Nginx-252524?style=for-the-badge&logo=nginx&logoColor=f5f5f4" />
+</p>
+
+<br />
+
+## GitHub
 
 <div align="center">
 
 <a href="https://github.com/Fix85">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Fix85&theme=react-dark&hide_border=true&bg_color=00000000&color=FFFFFF&line=6E6FF5&point=FFFFFF&area=true&area_color=6E6FF5&radius=8"
-    alt="Fix85 — contribution graph for the last year"
-    width="100%"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Fix85&hide_title=true&show_icons=true&bg_color=1f1f1e&border_color=2a2a29&border_radius=12&title_color=f5f5f4&text_color=a1a19c&icon_color=3b82f6&ring_color=3b82f6&include_all_commits=true&count_private=true&card_width=440" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Fix85&hide_title=true&show_icons=true&bg_color=fbfbfa&border_color=e8e8e6&border_radius=12&title_color=171716&text_color=55554f&icon_color=2563eb&ring_color=2563eb&include_all_commits=true&count_private=true&card_width=440" />
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=Fix85&hide_title=true&show_icons=true&bg_color=1f1f1e&border_color=2a2a29&border_radius=12&title_color=f5f5f4&text_color=a1a19c&icon_color=3b82f6&ring_color=3b82f6&include_all_commits=true&count_private=true&card_width=440" alt="Fix85 GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Fix85&hide_title=true&layout=compact&langs_count=8&bg_color=1f1f1e&border_color=2a2a29&border_radius=12&title_color=f5f5f4&text_color=a1a19c&hide=html,css&card_width=380" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Fix85&hide_title=true&layout=compact&langs_count=8&bg_color=fbfbfa&border_color=e8e8e6&border_radius=12&title_color=171716&text_color=55554f&hide=html,css&card_width=380" />
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fix85&hide_title=true&layout=compact&langs_count=8&bg_color=1f1f1e&border_color=2a2a29&border_radius=12&title_color=f5f5f4&text_color=a1a19c&hide=html,css&card_width=380" alt="Fix85 top languages" />
+  </picture>
 </a>
-
-</div>
-
-<br />
-
-<!-- ─── FOOTER ──────────────────────────────────────────────────── -->
-
-<div align="center">
-
-<sub>Thanks for stopping by ✨&nbsp;·&nbsp;<code>© MMXXVI</code></sub>
 
 </div>
