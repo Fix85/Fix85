@@ -56,19 +56,6 @@
 
 <br />
 
-## Open Source
-
-| Project | Stack | Description |
-|---|---|---|
-| [SelfNametag](https://github.com/Fix85/SelfNametag) | `Java` | Shows your own nametag above your head in third-person (F5). |
-| [SoundCulling](https://github.com/Fix85/SoundCulling) | `Java` | Block individual sound events via Mod Menu in Minecraft. |
-| [ParticleCulling](https://github.com/Fix85/ParticleCulling) | `Java` | Block individual particle types via Mod Menu to boost FPS. |
-| [beautiful-text](https://github.com/Fix85/beautiful-text) | `Java` | Automatically formats chat messages with color and style codes. |
-| [AutoVault](https://github.com/Fix85/AutoVault) | `Java` | Lightweight Fabric client utility for Minecraft. |
-| [PingDisplay](https://github.com/Fix85/PingDisplay) | `Java` | Clean latency HUD indicator for Fabric. |
-
-<br />
-
 ## Tech Stack
 
 <p>
